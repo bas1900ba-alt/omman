@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="mainstyles.css">
+</head>
+<body>
+<img src= "images/111111111444.png" alt="bashar22 logo"/>
+      <nav class="bashar22">
+    
+    <!-- Header Bar -->
+    <div class="top-bar">
+        <!-- <a href="#" class="top-link" onclick="toggleMenuBox()">الصفحة الرئيسية</a> -->
+        <a href="info.html" class="top-link">تواصل معنا </a>
+        <a href="loginPage.html" class="top-link">تسجيل الخروج</a>
+    </div>    
+
+    <div class="page-container">
+        <div id="menuBox" class="menu-box">
+            <h2>الصفحة الرئيسية</h2>
+            <a href="receive.html" class="menu-button">استلام المناوبة قاعدة غلا الجويه </a>
+            <a href="leaves.html" class="menu-button">تقديم البلاغات </a>
+            <a href="violations.html" class="menu-button">استمارة المخالفات القاعدة</a>
+            <a href="permits.html" class="menu-button">طلب تقديم تصاريح</a>
+            <a href="reports.html" class="menu-button">قسم الاطفاء قاعدة غلا الجويه </a>
+            <a href="cyber.html" class="menu-button">قسم الابتزاز الالكتروني</a>
+        </div>
+
+        <div class="quote-box">
+            <img src="images/2.jpg" alt="القائد" class="commander-img">
+            <p class="quote-text">
+                أيها الأبطال الأشاوس... أنتم تمثلون أحد أهم ركائز هذا السلاح<br>
+                ولن ندخر أي جهد في سبيل تطوير وتسمية الكادر البشري بما يتماشى مع 
+                احتياجات السلاح الحالية
+                ويتواكب مع المتطلبات المستقبلية - بمشيئة الله تعالى -
+                ووفقاً للموارد المالية المتاحة لذلك.
+            </p>
+        </div>
+    </div>
+
+    <!-- <script>
+        function toggleMenuBox() {
+            const menu = document.getElementById("menuBox");
+            menu.style.display = (menu.style.display === "none") ? "block" : "none";
+        }
+        </script> -->
+        
+        
+</body>
+</html>
